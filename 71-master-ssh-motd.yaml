@@ -9,7 +9,7 @@ spec:
     ignition:
       version: 3.2.0
   storage:
-	files:
+    files:
 	- filesystem: root
 	  mode: 0444
 	  overwrite: true
