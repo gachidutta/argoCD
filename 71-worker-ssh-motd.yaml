@@ -15,4 +15,4 @@ spec:
 		overwrite: true
         path: /etc/motd
         contents:
-        source: data:text/plain;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBATUFTVEVSTk9ERVMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIwo=
+          source: data:text/plain;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBATUFTVEVSTk9ERVMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIwo=
